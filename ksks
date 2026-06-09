@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Portfólio - Victor Emanuell</title>
+</head>
+<body>
+    <h1>Victor Emanuell</h1>
+    <p>Designer e criador de conteúdo.</p>
+
+    <h2>Projetos</h2>
+    <ul>
+        <li>Identidade Visual VIZE</li>
+        <li>Design para redes sociais</li>
+        <li>Projetos para jogos</li>
+    </ul>
+</body>
+</html>
